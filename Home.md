@@ -5,15 +5,13 @@
 - React
 - SpringBoot - Java11  
 - JPA - Hibernate  
-***
 - AWS EC2 - UbuntuOs  
 - AWS RDS - MariaDB  
-***
-- JIRA (협업 관리 도구)  
-- PostMan (HTTP 동작 확인)  
-- MobaXterm (AWS EC2 console 접근)  
-- DBeaver (AWS RDS 접근)  
-***
+- ETC Tool  
+JIRA (협업 관리 도구)  
+PostMan (HTTP 동작 확인)  
+MobaXterm (AWS EC2 console 접근)  
+DBeaver (AWS RDS 접근)  
 ## Architecture
 - DevelopmentOperations  
 ![MenMeet WEB SERVICE](https://user-images.githubusercontent.com/79188190/200056473-1dae436d-5cfe-4341-865f-cfbb7b0a1706.png)
