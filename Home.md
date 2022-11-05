@@ -1,7 +1,3 @@
-# MenMeet_Remaster wiki
-목차  
-
-
 ## Architecture
 - DevelopmentOperations  
 ![MenMeet WEB SERVICE](https://user-images.githubusercontent.com/79188190/200056473-1dae436d-5cfe-4341-865f-cfbb7b0a1706.png)
