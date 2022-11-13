@@ -11,12 +11,16 @@
 
 프로시저 코드   
 `
-CREATE PROCEDURE MenMeetDatabase.showPostList(IN _category INT, IN _isMentor INT, IN _keyword VARCHAR(20), IN _pageNum INT)
+CREATE DEFINER=`mentoss`@`%` PROCEDURE `MenMeetDatabase`.`showPostList`(IN _category INT, IN _isMentor INT, IN _keyword VARCHAR(20), IN _pageNum INT)
 BEGIN
+	DECLARE pageCounter INT ;
+	SET pageCounter = (_pageNum - 1) * 10;
 	SELECT * FROM mentoring_post mp 
 	WHERE  IF (_category IS NULL, mp.category IS NOT NULL , mp.category = _category)
 	AND IF (_isMentor IS NULL, mp.mentoring_target IS NOT NULL, mp.mentoring_target = _isMentor)
 	AND IF (_keyword IS NULL, mp.title IS NOT NULL, mp.title LIKE CONCAT('%',_keyword,'%')OR  mp.content LIKE CONCAT('%',_keyword,'%'))
+	ORDER BY mp.post_num  DESC 
+	LIMIT pageCounter, 10
 	;
 END
 `
